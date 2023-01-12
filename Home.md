@@ -1,0 +1,1 @@
+La presente wiki provee información acerca del proyecto SILP (Sistema de información para la liquidación de propinas), funcionamiento y generalidades.
